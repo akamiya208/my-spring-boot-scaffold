@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: my-spring-boot-scaffold
+  web:
+    resources:
+      add-mappings: false
